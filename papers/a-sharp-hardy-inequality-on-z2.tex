@@ -1,55 +1,72 @@
 \documentclass[11pt]{amsart}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
-\usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb,amsthm,mathtools,microtype,etoolbox}
-\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
-\hypersetup{
-  pdftitle={A sharp Hardy inequality on Z2},
-  pdfsubject={Sharp logarithmic Hardy inequality and positive remainder},
-  pdfauthor={Natanael Alpay and Nika Areshidze}
-}
+
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\numberwithin{equation}{section}
+\usepackage{enumitem}
+\usepackage{microtype}
+\setlength{\emergencystretch}{1.5em}
+\usepackage{hyperref}
+\usepackage[margin=1.15in]{geometry}
+
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
-\numberwithin{equation}{section}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{definition}[theorem]{Definition}
+
 \newcommand{\Z}{\mathbb Z}
 \newcommand{\R}{\mathbb R}
 \newcommand{\E}{\mathcal E}
 \newcommand{\V}{\mathcal V}
-\newcommand{\supp}{\operatorname{supp}}
 \newcommand{\Cc}{C_c}
-\allowdisplaybreaks[1]
-\title[A sharp Hardy inequality on $\Z^2$]{A sharp Hardy inequality on $\Z^2$}
-\author[N. Alpay]{Natanael Alpay}
-\author[N. Areshidze]{Nika Areshidze}
-\address[Nika Areshidze]{Department of Mathematics, University of California, Irvine, CA 92697, USA}
+
+\title[A sharp Hardy inequality on $\Z^2$]
+{A sharp Hardy inequality on $\Z^2$}
+
+\author{Natanael Alpay}
+\address{
+Department of Mathematics,
+University of California, Irvine,
+Irvine, CA 92697, USA
+}
+\email{nalpay@uci.edu}
+
+\author{Nika Areshidze}
+\address{
+Department of Mathematics,
+University of California, Irvine,
+Irvine, CA 92697, USA
+}
 \email{nareshid@uci.edu}
+
+\subjclass[2020]{Primary 26D15; Secondary 39A12.}
+
 \keywords{Discrete Hardy inequality, square lattice, sharp constant,
 supersolution, logarithmic weight}
-\date{November 4, 2026}
 
-% Display the date below the author name.
-\makeatletter
-\patchcmd{\@adminfootnotes}
-  {\ifx\@empty\@date\else \@footnotetext{\@setdate}\fi}
-  {}{}{\errmessage{Unable to relocate the date}}
-\patchcmd{\@setauthors}
-  {\MakeUppercase{\authors}}
-  {\MakeUppercase{\authors}\par\nobreak\vspace{6pt}%
-   {\normalfont\normalsize\@date\par}}
-  {}{\errmessage{Unable to display the date below the author}}
-\makeatother
+\date{}
+
+\hypersetup{
+hidelinks,
+pdftitle={A sharp Hardy inequality on Z²},
+pdfauthor={Natanael Alpay and Nika Areshidze},
+pdfsubject={Sharp logarithmic Hardy inequality and positive remainder}
+}
 
 \begin{document}
+
 \begin{abstract}
 We prove the Hardy inequality on $\Z^2$ with Euclidean weight
 $|x|^{-2}(\log|x|)^{-2}$ and sharp constant $1/4$, for finitely supported
 functions vanishing on $\{|x|\le1\}$.
 \end{abstract}
+
 \maketitle
-\vspace{-18pt}
+
+\setlength{\abovedisplayskip}{5pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{5pt plus 2pt minus 2pt}
+\setlength{\belowdisplayshortskip}{4pt plus 2pt minus 2pt}
 
 \section{Introduction}
 
@@ -401,30 +418,24 @@ Removing any fixed finite set from the weighted sums changes them
 by $O(1)$; the coefficient remains sharp after such a removal.
 
 \begin{thebibliography}{9}
-
 \bibitem{HKP}
-P. Hake, M. Keller and F. Pogorzelski,
+P.~Hake, M.~Keller and F.~Pogorzelski,
 \emph{Optimal Hardy inequalities for random walks on $\Z^2$},
-arXiv:2608.24213v1, 25 August 2026.
-\url{https://arxiv.org/abs/2608.24213v1}.
-
+\href{https://arxiv.org/abs/2608.24213v1}{arXiv:2608.24213v1}, 25 August 2026.
 \bibitem{HY}
-X. Huang and D. Ye,
+X.~Huang and D.~Ye,
 \emph{One-dimensional sharp discrete Hardy--Rellich inequalities},
-J. Lond. Math. Soc. (2) \textbf{109} (2024), no.~1, e12838.
-\url{https://doi.org/10.1112/jlms.12838}.
-
+J. Lond. Math. Soc. (2) \textbf{109} (2024), no.~1,
+\href{https://doi.org/10.1112/jlms.12838}{e12838}.
 \bibitem{KL}
-L. Kapitanski and A. Laptev,
+L.~Kapitanski and A.~Laptev,
 \emph{On continuous and discrete Hardy inequalities},
-J. Spectr. Theory \textbf{6} (2016), no.~4, 837--858.
-\url{https://doi.org/10.4171/JST/144}.
-
+J. Spectr. Theory \textbf{6} (2016), no.~4,
+\href{https://doi.org/10.4171/JST/144}{837--858}.
 \bibitem{KPP}
-M. Keller, Y. Pinchover and F. Pogorzelski,
+M.~Keller, Y.~Pinchover and F.~Pogorzelski,
 \emph{Optimal Hardy inequalities for Schr\"odinger operators on graphs},
-Comm. Math. Phys. \textbf{358} (2018), no.~2, 767--790.
-\url{https://doi.org/10.1007/s00220-018-3107-y}.
-
+Comm. Math. Phys. \textbf{358} (2018), no.~2,
+\href{https://doi.org/10.1007/s00220-018-3107-y}{767--790}.
 \end{thebibliography}
 \end{document}
